@@ -1,0 +1,13 @@
+build/
+dist/
+*.apk
+*.ipa
+*.app/
+*.so
+*.dylib
+*.metallib
+*.spv
+*.keystore
+*.p12
+*.mobileprovision
+.DS_Store

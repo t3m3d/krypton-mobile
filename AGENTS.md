@@ -1,0 +1,7 @@
+# Native-only mandate
+
+Use Krypton .k/.ks and Objective-K for compiler, runtime, game engine, GC, UI and native platform integration. No C/C++/Objective-C, generated C, Clang or LLVM compiler fallback. GPU shader languages and official SDK packaging, signing, linking and shader tools are allowed. Test shell only orchestrates Krypton. Preserve upstream SmackUI and SOCAM licensing boundaries. Do not introduce proprietary source without authorization.
+
+First run the native regression gate with a matching compiler and stdlib. Source-only status is not compilation success. Keep native tests and device test logs separate. Audit `kryptonlang/krypton` before adopting a function or ABI; keep mobile package separate and propose compiler changes upstream explicitly. Prioritize actual heap GC with precise roots, compiler type/async support, native mobile binary emission, real JNI/UIKit and Metal/Vulkan integrations, native services, and measured performance. Never substitute fake or desktop-only APIs for unsupported mobile ones. Do not advertise parity until native benchmarks and acceptance gates pass.
+
+Continuum: preserve canonical checkpoint format and fail-closed replay; never execute external I/O during replay. Keep secrets, native pointers and executable code out of snapshots. Do not equate policy flags with real permissions. Run native regression and cross-backend determinism tests before adding syntax or claiming support.
